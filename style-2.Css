@@ -1,0 +1,38 @@
+body {
+    background-color:green ;
+    font-family: green;
+    margin: 20px;
+}
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+h2 {
+    color: purple;
+}
+img {
+    width: 300px;
+    border: 2px solid darkblue;
+    display: block;
+    margin: auto;
+}
+button {
+    background-color: darkblue;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+}
+table {
+    width: 100%;
+    background-color: white;
+    text-align: center;
+}
+th {
+    background-color: darkblue;
+    color: white;
+    padding: 10px;
+}
+td {
+    padding: 10px;
+    border: 1px solid darkblue;
+}
